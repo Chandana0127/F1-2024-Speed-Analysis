@@ -1,0 +1,14 @@
+# FastF1 cache (large, don't commit)
+fastf1_cache/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
